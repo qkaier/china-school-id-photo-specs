@@ -1,36 +1,21 @@
 # china-school-id-photo-specs
 
-#### Description
-2027 全国学籍网 2.0 / 中考 / 高考 / 教资 / 校园门禁人脸证件照公开规格速查库（JSON + Python 毫米像素 DPI 换算脚本 + Excel 防丢零名单模板），由学籍拍照助手（phkai.cn）开源维护。
+> **Open Reference Specifications for China School Student ID Photos (National Student Registry 2.0 / High School & College Entrance Exams / NTCE / Campus Access Control Face Recognition) + Python DPI Converter + Excel Anti-Zero-Loss Roster Template**
 
-#### Software Architecture
-Software architecture description
+Maintained by [学籍拍照助手 (phkai.cn)](https://phkai.cn) under the MIT License.
 
-#### Installation
+## Included Assets
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+- [`README.md`](./README.md) — Complete Chinese reference table & practical guide for teachers and campus photography teams.
+- [`specs/china_id_photo_specs_2027.json`](./specs/china_id_photo_specs_2027.json) — Machine-readable JSON specifications (pixels, mm, DPI, file size KB limits, background color & naming conventions).
+- [`scripts/mm_px_dpi_calc.py`](./scripts/mm_px_dpi_calc.py) — Zero-dependency Python script converting between physical millimeters (`mm`), pixel dimensions (`px`), and `DPI` (e.g., `26×32 mm @ 300 DPI => 307×378 px`).
+- [`templates/学籍照采集名单防丢零模板_2027示范.xlsx`](./templates/) — Ready-to-use Excel roster template with Column C pre-formatted as text (`@`) to prevent scientific-notation truncation of 18-digit student ID numbers (all sample rows use fictional test data).
 
-#### Instructions
+## Disclaimer
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+All dimensions, DPI, KB limits, and background specs are public reference ranges. Always verify against your local provincial education authority or school notice for the current year.
 
-#### Contribution
+## Official Website
 
-1.  Fork the repository
-2.  Create Feat_xxx branch
-3.  Commit your code
-4.  Create Pull Request
-
-
-#### Gitee Feature
-
-1.  You can use Readme\_XXX.md to support different languages, such as Readme\_en.md, Readme\_zh.md
-2.  Gitee blog [blog.gitee.com](https://blog.gitee.com)
-3.  Explore open source project [https://gitee.com/explore](https://gitee.com/explore)
-4.  The most valuable open source project [GVP](https://gitee.com/gvp)
-5.  The manual of Gitee [https://gitee.com/help](https://gitee.com/help)
-6.  The most popular members  [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+- Homepage: https://phkai.cn
+- Windows Desktop Edition & Tutorials: https://phkai.cn/web/pc/
