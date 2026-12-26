@@ -1,4 +1,83 @@
 {
+  "schema_version": "2027.2",
+  "updated_at": "2026-12-26",
+  "disclaimer": "本数据汇总自常见公开考试与证件照参考标准，各省市及机构每年可能微调，实际使用请务必以当地当年正式通知为准。",
+  "presets": [
+    {
+      "id": "xueji_2_0",
+      "name": "全国中小学学籍网 2.0 常见参考规格",
+      "category": "学籍建档",
+      "width_mm": 26,
+      "height_mm": 32,
+      "width_px": 307,
+      "height_px": 378,
+      "dpi": 300,
+      "max_kb": 60,
+      "format": "JPG (JFIF)",
+      "naming_example": "姓名+学籍号.jpg（虚构示例：林晓明+G610102201404210024.jpg）",
+      "notes": "26mm/25.4*300≈307px，32mm/25.4*300≈378px；需写入真实 JFIF 300DPI 文件头，不可仅修改 .png 后缀。"
+    },
+    {
+      "id": "zhongkao_common",
+      "name": "多省中考报名电子照常见档位",
+      "category": "中考报名",
+      "width_mm": 33,
+      "height_mm": 48,
+      "width_px": 390,
+      "height_px": 567,
+      "alt_px": [
+        "240x320",
+        "480x640",
+        "168x240"
+      ],
+      "dpi": 300,
+      "max_kb": 60,
+      "format": "JPG",
+      "notes": "不同地市像素与 KB 上限存在差异，请以当地当年正式通知为准。"
+    },
+    {
+      "id": "gaokao_common",
+      "name": "高考 / 高职单招 / 专升本报名常见规格",
+      "category": "升学考务",
+      "width_px": 480,
+      "height_px": 640,
+      "dpi": 300,
+      "max_kb": 80,
+      "format": "JPG",
+      "notes": "具体以省级教育考试院当年通知为准。"
+    },
+    {
+      "id": "ntce_teacher_cert",
+      "name": "中小学教师资格证（NTCE）常见参考",
+      "category": "职业资格",
+      "width_px": 150,
+      "height_px": 200,
+      "max_kb": 200,
+      "format": "JPG",
+      "notes": "具体以中小学教师资格考试网当次报名系统校验提示为准。"
+    },
+    {
+      "id": "cet_postgrad",
+      "name": "大学英语四六级 / 考研报名常见档位",
+      "category": "高校考务",
+      "width_px": 240,
+      "height_px": 320,
+      "alt_px": [
+        "390x567",
+        "480x640"
+      ],
+      "dpi": 300,
+      "max_kb": 100,
+      "format": "JPG",
+      "notes": "具体像素与体积上限请以考点当年通知为准。"
+    }
+  ],
+  "reference_tools": {
+    "browser_local_checker": "https://phkai.cn/web/photo-check/",
+    "project_homepage": "https://phkai.cn/web/"
+  }
+}
+{
   "schema_version": "2027.1",
   "updated_at": "2026-12-23",
   "disclaimer": "本数据汇总自常见公开考试与校园采像参考标准，各省市、各学校及各设备厂商每年可能微调，实际采集与上传请务必以当地当年正式通知为准。",
