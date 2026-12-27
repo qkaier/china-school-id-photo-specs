@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Universal mm <-> px <-> DPI calculator for standard ID / school photos (MIT License)."""
+"""Universal mm <-> px <-> DPI calculator for standard ID / school photos (MITNC-1.0 License)."""
 import argparse
 
 
