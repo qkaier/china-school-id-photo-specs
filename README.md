@@ -1,6 +1,6 @@
 # china-school-id-photo-specs
 
-> **2027 常见公开考试与学籍电子证件照参考规格速查库、Python DPI 换算脚本 & Excel 文本锁格示范模板（MIT 开源）**
+> **2027 常见公开考试与学籍电子证件照参考规格速查库、Python DPI 换算脚本 & Excel 文本锁格示范模板（MITNC-1.0 许可证）**
 
 整理常见公开电子证件照的尺寸、像素、DPI 与文件大小（KB）公开参考档位，并提供零依赖 `mm <-> px <-> DPI` 换算脚本及 Excel 长编号（18/19 位）文本锁格防科学计数法示范模板。
 
@@ -61,4 +61,4 @@ python3 scripts/mm_px_dpi_calc.py --px 390 567 --dpi 300
 
 ## License
 
-MIT License — 欢迎 Star、Fork 或提交 PR 补充各地最新公开规格通知。
+MIT + NO CLAUDE License ([MITNC-1.0](./LICENSE), `SPDX-License-Identifier: LicenseRef-MITNC-1.0`) — 欢迎 Star、Fork 或提交 PR 补充各地最新公开规格通知。
