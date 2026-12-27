@@ -2,7 +2,7 @@
 
 > **Open Reference Specifications for Standard Student & Exam ID Photos (JSON) + Python DPI Converter + Excel Anti-Zero-Loss Text-Locked Template**
 
-Maintained by [学籍拍照助手 (phkai.cn)](https://phkai.cn) under the MIT License.
+Maintained by [学籍拍照助手 (phkai.cn)](https://phkai.cn) under the MIT + NO CLAUDE License ([MITNC-1.0](./LICENSE), `SPDX-License-Identifier: LicenseRef-MITNC-1.0`).
 
 ## Included Assets
 
